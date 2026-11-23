@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { EASE_EDITORIAL, motion, useReducedMotion } from "@/components/motion";
 import { SITE } from "@/lib/site";
 
@@ -50,6 +51,15 @@ export function LensCare() {
               The frame is only half the pair. Fitting, the coat on the lens
               and a later adjustment decide how the day actually feels.
             </p>
+            <div className="relative mt-8 aspect-[4/5] max-w-[17rem] overflow-hidden bg-mist">
+              <Image
+                src="/images/care/contact-lens.webp"
+                alt="A clear lens held at the eye"
+                fill
+                sizes="280px"
+                className="object-cover"
+              />
+            </div>
             <a
               href={SITE.whatsappHrefWithTopic(
                 "Hello Lenskarei Opticals, I would like to ask about lens care, coatings and a frame fitting at your Virugambakkam store."

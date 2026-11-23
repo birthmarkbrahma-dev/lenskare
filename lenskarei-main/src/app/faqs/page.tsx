@@ -104,7 +104,7 @@ const FAQ_GROUPS: FaqGroup[] = [
         id: "opening-hours",
         question: "What time is the store open?",
         answer:
-          "Indicative hours are Monday to Saturday, 10:00 AM – 9:00 PM, and Sunday, 10:30 AM – 8:30 PM. Please call or WhatsApp 9884468233 to confirm current opening hours before visiting.",
+          "Indicative hours are Monday to Friday, 10:00 AM – 9:00 PM, and Saturday to Sunday, 10:00 AM – 9:30 PM. Please call or WhatsApp 9884468233 to confirm current opening hours before visiting.",
       },
       {
         id: "check-before-visit",

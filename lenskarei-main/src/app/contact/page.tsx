@@ -82,18 +82,31 @@ export default function ContactPage() {
             </div>
           </Reveal>
 
-          <ImageFrameReveal delay={0.1} className="mt-12">
-            <div className="group relative aspect-[16/8] w-full overflow-hidden bg-mist">
-              <Image
-                src="/images/contact-store.jpg"
-                alt="Optical shopfront with a maroon awning and sunglasses in the window"
-                fill
-                priority
-                sizes="(max-width: 1280px) 100vw, 1200px"
-                className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
-              />
-            </div>
-          </ImageFrameReveal>
+          <div className="mt-12 grid gap-4 sm:grid-cols-2 sm:gap-5">
+            <ImageFrameReveal delay={0.08}>
+              <div className="group relative aspect-[2/3] w-full overflow-hidden bg-mist">
+                <Image
+                  src="/images/contact-store.webp"
+                  alt="Lenskarei Optical Store wall of frames, with the store logo above the shelves"
+                  fill
+                  priority
+                  sizes="(max-width: 640px) 100vw, 640px"
+                  className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                />
+              </div>
+            </ImageFrameReveal>
+            <ImageFrameReveal delay={0.16}>
+              <div className="group relative aspect-[3/4] w-full overflow-hidden bg-mist">
+                <Image
+                  src="/images/contact-coolers.webp"
+                  alt="Sunglasses arranged on lit shelves in the store"
+                  fill
+                  sizes="(max-width: 640px) 100vw, 640px"
+                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                />
+              </div>
+            </ImageFrameReveal>
+          </div>
 
           <div className="mt-16 grid gap-12 border-t border-maroon/15 pt-14 lg:grid-cols-12 lg:gap-16">
             {/* Store Details */}
@@ -156,7 +169,7 @@ export default function ContactPage() {
                   {SITE.hours.regular}
                 </p>
                 <p className="mt-1 text-base text-charcoal/88">
-                  {SITE.hours.sunday}
+                  {SITE.hours.weekend}
                 </p>
                 <p className="mt-3 text-xs leading-relaxed text-muted">
                   {SITE.hours.note}

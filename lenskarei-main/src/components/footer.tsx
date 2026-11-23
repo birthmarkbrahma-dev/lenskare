@@ -24,16 +24,17 @@ export function Footer() {
               and coolers in person, compare frame fit and details, and reach
               our store directly on WhatsApp or phone.
             </p>
-            <div className="mt-6 flex flex-wrap items-center gap-4 text-xs font-medium uppercase tracking-[0.14em] text-maroon/85">
+            <div className="mt-6 flex items-center gap-3">
               {SITE.socials.map((social) => (
                 <a
                   key={social.label}
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="underline decoration-maroon/30 underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
+                  aria-label={social.label}
+                  className="inline-flex h-10 w-10 items-center justify-center border border-maroon/20 bg-ivory transition-colors hover:border-maroon hover:bg-mist"
                 >
-                  {social.label}
+                  <img src={social.icon} alt="" className="h-5 w-5" />
                 </a>
               ))}
             </div>
@@ -65,8 +66,9 @@ export function Footer() {
               <p>{SITE.address.line1}</p>
               <p>{SITE.address.locality}</p>
             </address>
-            <p className="mt-3 text-xs leading-relaxed text-muted">
-              {SITE.hours.regular} · {SITE.hours.sunday}
+            <p className="mt-4 text-sm font-semibold leading-relaxed text-charcoal">
+              <span className="block">{SITE.hours.regular}</span>
+              <span className="mt-1 block">{SITE.hours.weekend}</span>
             </p>
             <div className="mt-5 flex flex-wrap gap-3 text-sm font-medium">
               <a

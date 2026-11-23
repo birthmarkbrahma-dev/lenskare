@@ -56,7 +56,7 @@ export function EyeCheck() {
             </figure>
           </ImageFrameReveal>
           <ImageFrameReveal delay={0.06} className="h-full">
-            <figure className="group relative aspect-[4/3] overflow-hidden bg-[#3a0c16] sm:aspect-auto sm:h-full">
+            <figure className="group relative aspect-[4/3] overflow-hidden bg-[#3a0c16]">
               <Image
                 src="/images/care/eye-child.webp"
                 alt="A child wearing a sturdy pair of glasses"
@@ -67,7 +67,7 @@ export function EyeCheck() {
             </figure>
           </ImageFrameReveal>
           <ImageFrameReveal delay={0.1} className="h-full">
-            <figure className="group relative aspect-[4/3] overflow-hidden bg-[#3a0c16] sm:aspect-auto sm:h-full">
+            <figure className="group relative aspect-[4/3] overflow-hidden bg-[#3a0c16]">
               <Image
                 src="/images/care/eye-senior.webp"
                 alt="A man wearing everyday prescription glasses"

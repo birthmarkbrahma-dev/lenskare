@@ -75,13 +75,7 @@ export function Header() {
           })}
         </nav>
 
-        <div className="hidden items-center gap-3 sm:flex">
-          <a
-            href={SITE.telHref}
-            className="hidden px-3 py-2 text-sm font-medium text-charcoal/85 transition-colors hover:text-maroon xl:inline"
-          >
-            Call {SITE.phoneRaw}
-          </a>
+        <div className="hidden items-center sm:flex">
           <a
             href={SITE.whatsappHref}
             target="_blank"
@@ -160,22 +154,14 @@ export function Header() {
                 );
               })}
 
-              <div className="mt-4 flex flex-wrap gap-3 pt-1">
-                <a
-                  href={SITE.telHref}
-                  className="flex-1 border border-maroon/25 px-4 py-2.5 text-center text-sm font-medium text-maroon"
-                >
-                  Call {SITE.phoneRaw}
-                </a>
-                <a
-                  href={SITE.mapsHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex-1 border border-maroon/25 px-4 py-2.5 text-center text-sm font-medium text-charcoal"
-                >
-                  Directions
-                </a>
-              </div>
+              <a
+                href={SITE.mapsHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 border border-maroon/25 px-4 py-2.5 text-center text-sm font-medium text-charcoal"
+              >
+                Directions
+              </a>
             </div>
           </motion.div>
         ) : null}

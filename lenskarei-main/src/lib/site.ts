@@ -18,16 +18,16 @@ export const SITE = {
   },
   // Dummy placeholders — easy to swap when confirmed by client
   hours: {
-    regular: "Mon – Sat: 10:00 AM – 9:00 PM",
-    sunday: "Sun: 10:30 AM – 8:30 PM",
+    regular: "Mon – Fri: 10:00 AM – 9:00 PM",
+    weekend: "Sat – Sun: 10:00 AM – 9:30 PM",
     note: "Timings are indicative — please call or WhatsApp 98844 68233 to confirm before visiting.",
   },
   mapsHref:
     "https://www.google.com/maps/search/?api=1&query=No.+83+Kaliamman+Koil+Street+Virugambakkam+Chennai+600092",
   socials: [
-    { label: "Instagram", href: "https://instagram.com", placeholder: true },
-    { label: "Facebook", href: "https://facebook.com", placeholder: true },
-    { label: "Google Business", href: "https://maps.google.com", placeholder: true },
+    { label: "Instagram", href: "https://instagram.com", icon: "/images/social/instagram.svg" },
+    { label: "Facebook", href: "https://facebook.com", icon: "/images/social/facebook.svg" },
+    { label: "Google Business", href: "https://www.google.com/maps/search/?api=1&query=No.+83+Kaliamman+Koil+Street+Virugambakkam+Chennai+600092", icon: "/images/social/google.svg" },
   ],
   nav: [
     { label: "Home", href: "/" },
