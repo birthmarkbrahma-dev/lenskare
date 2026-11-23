@@ -19,6 +19,7 @@ export function HeroShowcase() {
   const [held, setHeld] = useState(false);
   const [manualPause, setManualPause] = useState(false);
   const [mode, setMode] = useState<"coolers" | "power">("power");
+  const [person, setPerson] = useState<"her" | "him">("her");
 
   const catalog = mode === "power" ? POWER_LOOKS : LOOKS;
   const look = catalog[index] ?? catalog[0];
@@ -69,16 +70,16 @@ export function HeroShowcase() {
         >
           {catalog.map((item) => (
             <motion.div
-              key={item.id}
+              key={`${person}-${item.id}`}
               className="absolute inset-0"
               animate={{ opacity: item.id === look.id ? 1 : 0 }}
               transition={{ duration: reduced ? 0 : 0.7, ease: EASE_EDITORIAL }}
             >
               <Image
-                src={item.image}
+                src={person === "her" ? item.imageWoman : item.image}
                 alt={
                   item.id === look.id
-                    ? `The same man wearing clear ${item.name.toLowerCase()} ${mode === "power" ? "prescription glasses" : "sunglasses"}`
+                    ? `A ${person === "her" ? "woman" : "man"} wearing ${item.name.toLowerCase()} ${mode === "power" ? "prescription glasses" : "sunglasses"}`
                     : ""
                 }
                 fill
@@ -157,8 +158,8 @@ export function HeroShowcase() {
               className="mt-4 max-w-xl text-sm leading-relaxed text-ivory/70 sm:text-base"
             >
               {mode === "power"
-                ? "Power glasses with a clear lens, at our optical store in Virugambakkam. The frame on him changes live — then we match the number in the lens."
-                : "Coolers and sunglasses at the same store. The silhouette on him changes live — ask about the shape, then try the fit in person."}
+                ? `Power glasses with a clear lens, at our optical store in Virugambakkam. The frame on ${person === "her" ? "her" : "him"} changes live — then we match the number in the lens.`
+                : `Coolers and sunglasses at the same store. The silhouette on ${person === "her" ? "her" : "him"} changes live — ask about the shape, then try the fit in person.`}
             </motion.p>
 
             <motion.div
@@ -202,6 +203,25 @@ export function HeroShowcase() {
               }}
             >
               <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
+                <div className="flex flex-wrap gap-2">
+                <div className="flex border border-ivory/25">
+                  {(["her", "him"] as const).map((item) => (
+                    <button
+                      key={item}
+                      type="button"
+                      aria-pressed={person === item}
+                      onClick={() => {
+                        setPerson(item);
+                        setHeld(true);
+                      }}
+                      className={`px-3 py-1.5 text-[11px] font-medium uppercase tracking-[0.14em] ${
+                        person === item ? "bg-ivory text-maroon" : "text-ivory/75"
+                      }`}
+                    >
+                      {item === "her" ? "Her" : "Him"}
+                    </button>
+                  ))}
+                </div>
                 <div className="flex border border-ivory/25">
                   {(["power", "coolers"] as const).map((item) => (
                     <button
@@ -221,8 +241,9 @@ export function HeroShowcase() {
                     </button>
                   ))}
                 </div>
+                </div>
                 <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-ivory/60">
-                  {running ? "Live on him" : "Style held"}
+                  {running ? (person === "her" ? "Live on her" : "Live on him") : "Style held"}
                 </p>
                 <button
                   type="button"

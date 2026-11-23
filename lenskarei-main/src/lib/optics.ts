@@ -7,6 +7,7 @@ export const POWER_LOOKS = [
     finish: "Acetate",
     lens: ["#8d3048", "#3a1020"],
     image: "/images/power/square.jpg",
+    imageWoman: "/images/power/f-square.webp",
     product: "/images/power/product-square.jpg",
   },
   {
@@ -17,6 +18,7 @@ export const POWER_LOOKS = [
     finish: "Metal",
     lens: ["#e0b15a", "#7a5420"],
     image: "/images/power/round.jpg",
+    imageWoman: "/images/power/f-round.webp",
     product: "/images/power/product-round.jpg",
   },
   {
@@ -27,6 +29,7 @@ export const POWER_LOOKS = [
     finish: "Metal",
     lens: ["#9a96a2", "#2a2830"],
     image: "/images/power/rectangle.jpg",
+    imageWoman: "/images/power/f-rectangle.webp",
     product: "/images/power/product-reading.jpg",
   },
 ] as const;

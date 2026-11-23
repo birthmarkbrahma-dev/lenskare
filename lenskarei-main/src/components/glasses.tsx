@@ -8,6 +8,7 @@ export const LOOKS = [
     metal: false,
     finish: "Acetate",
     image: "/images/looks/square.jpg",
+    imageWoman: "/images/looks/f-square.webp",
     product: "/images/coolers/square.jpg",
   },
   {
@@ -19,6 +20,7 @@ export const LOOKS = [
     metal: true,
     finish: "Metal",
     image: "/images/looks/aviator.jpg",
+    imageWoman: "/images/looks/f-aviator.webp",
     product: "/images/coolers/aviator.jpg",
   },
   {
@@ -30,6 +32,7 @@ export const LOOKS = [
     metal: true,
     finish: "Metal",
     image: "/images/looks/round.jpg",
+    imageWoman: "/images/looks/f-round.webp",
     product: "/images/coolers/round.jpg",
   },
   {
@@ -41,6 +44,7 @@ export const LOOKS = [
     metal: false,
     finish: "Acetate",
     image: "/images/looks/cateye.jpg",
+    imageWoman: "/images/looks/f-cateye.webp",
     product: "/images/coolers/cateye.jpg",
   },
   {
@@ -52,6 +56,7 @@ export const LOOKS = [
     metal: false,
     finish: "Acetate",
     image: "/images/looks/rectangle.jpg",
+    imageWoman: "/images/looks/f-rectangle.webp",
     product: "/images/coolers/rectangle.jpg",
   },
   {
@@ -63,6 +68,7 @@ export const LOOKS = [
     metal: true,
     finish: "Metal",
     image: "/images/looks/geometric.jpg",
+    imageWoman: "/images/looks/f-geometric.webp",
     product: "/images/coolers/geometric.jpg",
   },
 ] as const;

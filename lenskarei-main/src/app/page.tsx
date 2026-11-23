@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { BrandRail } from "@/components/brand-rail";
+import { EyeCheck } from "@/components/eye-check";
 import { LOOKS } from "@/components/glasses";
 import { HeroShowcase } from "@/components/hero-showcase";
 import { LensCare } from "@/components/lens-care";
@@ -13,6 +14,7 @@ export default function HomePage() {
     <main>
       <HeroShowcase />
       <BrandRail />
+      <EyeCheck />
 
       <section className="py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">

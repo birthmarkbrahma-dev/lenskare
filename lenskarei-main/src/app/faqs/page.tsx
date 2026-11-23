@@ -47,6 +47,12 @@ const FAQ_GROUPS: FaqGroup[] = [
     title: "Power Optics",
     items: [
       {
+        id: "free-eye-check",
+        question: "Do you offer a free eye checkup?",
+        answer:
+          "Yes. A complimentary eye check is available at the Virugambakkam store. Message 9884468233 to book a time. It helps us start a power for everyday glasses. For an eye condition, please see a doctor.",
+      },
+      {
         id: "power-glasses",
         question: "Do you make power glasses as well as coolers?",
         answer:
