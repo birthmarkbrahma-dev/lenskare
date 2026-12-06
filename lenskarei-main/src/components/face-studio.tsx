@@ -117,17 +117,15 @@ export function FaceStudio() {
           <p className="mt-5 max-w-xl text-sm leading-relaxed text-muted">
             This is a starting point, not a rule. Nose bridge, temple length
             and the power in the lens decide the pair. Try it on at
-            Virugambakkam, or send a front-facing photo on WhatsApp.
+            Virugambakkam, or send a front facing photo on WhatsApp.
           </p>
           <a
-            href={SITE.whatsappHrefWithTopic(
-              `Hello Lenskarei Opticals, I have a ${face.name.toLowerCase()} face and would like help choosing ${face.frame.toLowerCase()} power glasses.`
-            )}
+            href={SITE.whatsappHref}
             target="_blank"
             rel="noopener noreferrer"
             className="mt-6 inline-flex items-center justify-center bg-maroon px-6 py-3.5 text-sm font-medium tracking-wide text-ivory transition-all duration-200 hover:-translate-y-0.5 hover:bg-accent"
           >
-            Ask about {face.name.toLowerCase()} frames
+            Enquire on WhatsApp
           </a>
         </div>
       </div>

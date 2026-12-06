@@ -91,7 +91,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col justify-between gap-3 border-t border-maroon/12 pt-6 text-xs text-muted sm:flex-row sm:items-center">
-          <p>© {year} Lenskarei Opticals. Virugambakkam, Chennai – 600092.</p>
+          <p>© {year} Lenskarei Opticals. Virugambakkam, Chennai 600092.</p>
           <p>Browse online · Enquire on WhatsApp · Visit in store</p>
         </div>
       </div>

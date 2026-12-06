@@ -88,14 +88,12 @@ export function PowerStudio() {
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a
-              href={SITE.whatsappHrefWithTopic(
-                `Hello Lenskarei Opticals, I would like to ask about ${look.name.toLowerCase()} power glasses at your Virugambakkam store.`
-              )}
+              href={SITE.whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center bg-maroon px-6 py-3.5 text-sm font-medium tracking-wide text-ivory transition-all duration-200 hover:-translate-y-0.5 hover:bg-accent"
             >
-              Ask about this power frame
+              Enquire on WhatsApp
             </a>
             <Link
               href="/contact"

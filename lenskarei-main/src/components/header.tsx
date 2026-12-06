@@ -30,7 +30,7 @@ export function Header() {
           href="/"
           onClick={() => setMobileOpen(false)}
           className="group flex items-center gap-3 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-maroon"
-          aria-label="Lenskarei Opticals — Home"
+          aria-label="Lenskarei Opticals home"
         >
           <Image
             src="/brand/logo-mark.png"

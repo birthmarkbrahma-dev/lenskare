@@ -6,27 +6,27 @@ import { ShapeStudio } from "@/components/shape-studio";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Eyewear Guide | Frame Shapes and Sizes | Lenskarei Opticals",
+    absolute: "Frames | Frame Shapes and Sizes | Lenskarei Opticals",
   },
   description:
-    "Understand eyewear frame shapes, temple measurements such as 52–18–140, and materials before choosing your next pair at Lenskarei Opticals.",
+    "See round, square, rectangle, oval, cat eye, aviator and geometric frames, plus temple measurements such as 52-18-140, at Lenskarei Opticals.",
 };
 
-export default function EyewearGuidePage() {
+export default function FramesPage() {
   return (
     <main>
       <section className="py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <Reveal className="max-w-3xl">
             <p className="text-xs font-medium uppercase tracking-[0.2em] text-maroon">
-              Eyewear Guide
+              Frames
             </p>
             <h1 className="mt-3 font-serif text-4xl font-semibold leading-tight text-maroon sm:text-5xl lg:text-6xl">
               Know your frame before you choose
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-charcoal/88">
               Start with a shape you enjoy wearing, then compare the dimensions
-              and material. A size label alone does not tell the whole story—two
+              and material. A size label alone does not tell the whole story. Two
               designs can fit differently even when their labels match.
             </p>
           </Reveal>
@@ -51,7 +51,7 @@ export default function EyewearGuidePage() {
                 01 · Reading Frame Numbers
               </p>
               <h2 className="mt-3 font-serif text-3xl font-semibold leading-snug text-maroon sm:text-4xl">
-                What 52–18–140 means inside a temple
+                What 52-18-140 means inside a temple
               </h2>
             </Reveal>
 
@@ -59,9 +59,9 @@ export default function EyewearGuidePage() {
               <p className="text-base leading-relaxed text-muted sm:text-lg">
                 Frame measurements often appear as three numbers printed on the
                 inside of the temple arm. For example,{" "}
-                <strong className="font-medium text-charcoal">52–18–140</strong>{" "}
+                <strong className="font-medium text-charcoal">52-18-140</strong>{" "}
                 indicates a 52 mm lens width, an 18 mm bridge width and a 140 mm
-                temple length. This is an illustration—each frame design carries
+                temple length. This is an illustration. Each frame design carries
                 its own exact dimensions.
               </p>
 
@@ -112,7 +112,7 @@ export default function EyewearGuidePage() {
                 Start with a shape you like
               </h2>
               <p className="mt-4 text-base leading-relaxed text-muted">
-                Shape is a personal preference—the right pair balances style
+                Shape is a personal preference. The right pair balances style
                 with comfortable nose bridge support and temple balance.
               </p>
             </Reveal>

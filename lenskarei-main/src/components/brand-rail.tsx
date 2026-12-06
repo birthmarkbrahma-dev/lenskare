@@ -34,7 +34,11 @@ function Row({
   direction: "left" | "right";
 }) {
   const reduced = useReducedMotion();
-  const loop = reduced ? brands : [...brands, ...brands];
+  const filled =
+    brands.length >= 4
+      ? brands
+      : Array.from({ length: 6 }, (_, index) => brands[index % brands.length]);
+  const loop = reduced ? brands : [...filled, ...filled];
 
   return (
     <div
@@ -45,7 +49,7 @@ function Row({
       }
     >
       {loop.map((brand, index) => {
-        const duplicate = !reduced && index >= brands.length;
+        const duplicate = !reduced && index >= filled.length;
         return (
           <span
             key={`${brand.file}-${index}`}
@@ -54,7 +58,7 @@ function Row({
           >
             <img
               src={`/images/brands/${brand.file}`}
-              alt={duplicate ? "" : brand.name}
+              alt={!duplicate && (brands.length >= 4 || index === 0) ? brand.name : ""}
               draggable={false}
               className={`w-auto object-contain ${brand.mark ? "h-9 sm:h-10" : "h-6 sm:h-7"}`}
             />
@@ -65,15 +69,30 @@ function Row({
   );
 }
 
+const LENS_BRANDS = [{ name: "Zeiss", file: "zeiss.svg", mark: true }] as const;
+
 export function BrandRail() {
   return (
-    <section aria-label="Frame and lens brands" className="brand-rail border-y border-maroon/12 bg-ivory">
+    <section aria-label="Frame brands" className="brand-rail border-y border-maroon/12 bg-ivory">
       <p className="px-5 pt-4 text-center text-[10px] font-medium uppercase tracking-[0.22em] text-muted">
-        Frames and lenses · ask what is in store
+        Frame brands · ask what is in store
       </p>
       <div className="overflow-hidden pb-2 pt-1">
         <Row brands={FRAMES} direction="left" />
         <Row brands={LENSES} direction="right" />
+      </div>
+    </section>
+  );
+}
+
+export function LensBrandRail() {
+  return (
+    <section aria-label="Lens brands" className="brand-rail border-b border-maroon/12 bg-ivory">
+      <p className="px-5 pt-4 text-center text-[10px] font-medium uppercase tracking-[0.22em] text-muted">
+        Lens brands · ask what is in store
+      </p>
+      <div className="overflow-hidden pb-3 pt-1">
+        <Row brands={LENS_BRANDS} direction="right" />
       </div>
     </section>
   );

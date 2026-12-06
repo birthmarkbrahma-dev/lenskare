@@ -6,37 +6,45 @@ import { EASE_EDITORIAL, motion, useReducedMotion } from "@/components/motion";
 import { SITE } from "@/lib/site";
 
 const ORDER = [
+  "round",
   "square",
   "rectangle",
-  "round",
+  "oval",
   "cateye",
   "aviator",
   "geometric",
 ] as const;
 
+const OVAL = {
+  id: "oval",
+  name: "Oval",
+  finish: "Metal",
+  image: "/images/looks/oval.webp",
+} as const;
+
 const DETAILS: Record<(typeof ORDER)[number], string> = {
+  round: "Circular lens rims with a timeless, even outline.",
   square:
     "Angular outline with balanced height and width for a structured everyday look.",
   rectangle:
-    "Wider horizontal outline with a lower lens profile—clean and understated.",
-  round:
-    "Circular or near-circular lens rims with timeless vintage character.",
+    "Wider horizontal outline with a lower lens profile, clean and understated.",
+  oval: "A soft oval rim, taller than it is wide, with rounded corners.",
   cateye: "Subtly upswept outer corners that lift the brow line.",
   aviator:
-    "Pilot-inspired silhouette, often featuring a double bridge and teardrop lens.",
+    "A pilot style silhouette, often with a double bridge and a teardrop lens.",
   geometric:
-    "Distinctive multi-angled rims beyond classic square and round forms.",
+    "Angled rims that sit apart from classic square and round forms.",
 };
 
 export function ShapeStudio() {
   const reduced = useReducedMotion();
-  const shapes = ORDER.map(
-    (id) => LOOKS.find((look) => look.id === id) ?? LOOKS[0]
+  const shapes = ORDER.map((id) =>
+    id === "oval" ? OVAL : (LOOKS.find((look) => look.id === id) ?? LOOKS[0])
   );
 
   return (
     <div>
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {shapes.map((shape, index) => (
           <motion.article
             key={shape.id}
@@ -83,9 +91,7 @@ export function ShapeStudio() {
         className="mt-10"
       >
         <a
-          href={SITE.whatsappHrefWithTopic(
-            "Hello Lenskarei Opticals, I read your Eyewear Guide and would like help choosing a frame shape and size."
-          )}
+          href={SITE.whatsappHref}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center justify-center bg-maroon px-7 py-3.5 text-sm font-medium tracking-wide text-ivory transition-all duration-200 hover:-translate-y-0.5 hover:bg-accent"

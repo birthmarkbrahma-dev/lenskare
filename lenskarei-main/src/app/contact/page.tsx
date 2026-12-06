@@ -8,33 +8,25 @@ export const metadata: Metadata = {
     absolute: "Contact Lenskarei Opticals | Chennai 600092",
   },
   description:
-    "Visit Lenskarei Opticals at No. 83, Kaliamman Koil Street, Virugambakkam, Chennai – 600092, or message us directly on WhatsApp at 9884468233.",
+    "Visit Lenskarei Opticals at No. 83, Kaliamman Koil Street, Virugambakkam, Chennai 600092, or message us directly on WhatsApp at 9884468233.",
 };
 
 const QUICK_TOPICS = [
   {
     title: "Enquire about Power Glasses",
     detail: "Ask about distance, reading and frames currently in the store.",
-    message:
-      "Hello Lenskarei Opticals, I would like to enquire about power glasses at your Virugambakkam store.",
   },
   {
-    title: "Enquire about Coolers & Sunglasses",
+    title: "Enquire about Coolers and Sunglasses",
     detail: "Ask about current shapes, tints and pricing at the store.",
-    message:
-      "Hello Lenskarei Opticals, I would like to enquire about coolers and sunglasses currently available at your Virugambakkam store.",
   },
   {
     title: "Share a Reference Style",
     detail: "Start a chat on WhatsApp, then attach a photo of a look you like.",
-    message:
-      "Hello Lenskarei Opticals, I would like to share a reference photo and check if similar styles are available in store.",
   },
   {
-    title: "Confirm Store Visit & Timings",
+    title: "Confirm Store Visit and Timings",
     detail: "Verify today’s hours and directions before heading over.",
-    message:
-      "Hello Lenskarei Opticals, I am planning to visit your Virugambakkam store—please confirm today's opening hours and directions.",
   },
 ] as const;
 
@@ -195,7 +187,7 @@ export default function ContactPage() {
                 {QUICK_TOPICS.map((topic) => (
                   <a
                     key={topic.title}
-                    href={SITE.whatsappHrefWithTopic(topic.message)}
+                    href={SITE.whatsappHref}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group flex items-center justify-between gap-4 border border-maroon/16 bg-mist/60 px-6 py-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-maroon hover:bg-mist hover:shadow-[0_16px_40px_-28px_rgba(96,0,24,0.8)]"

@@ -158,8 +158,8 @@ export function HeroShowcase() {
               className="mt-4 max-w-xl text-sm leading-relaxed text-ivory/70 sm:text-base"
             >
               {mode === "power"
-                ? `Power glasses with a clear lens, at our optical store in Virugambakkam. The frame on ${person === "her" ? "her" : "him"} changes live — then we match the number in the lens.`
-                : `Coolers and sunglasses at the same store. The silhouette on ${person === "her" ? "her" : "him"} changes live — ask about the shape, then try the fit in person.`}
+                ? `Power glasses with a clear lens, at our optical store in Virugambakkam. The frame on ${person === "her" ? "her" : "him"} changes live, then we match the number in the lens.`
+                : `Coolers and sunglasses at the same store. The silhouette on ${person === "her" ? "her" : "him"} changes live. Ask about the shape, then try the fit in person.`}
             </motion.p>
 
             <motion.div
@@ -175,16 +175,12 @@ export function HeroShowcase() {
                 {mode === "power" ? "Explore power optics" : "Explore coolers"}
               </Link>
               <a
-                href={SITE.whatsappHrefWithTopic(
-                  mode === "power"
-                    ? `Hello Lenskarei Opticals, I would like to see ${look.name} power glasses at your Virugambakkam store.`
-                    : `Hello Lenskarei Opticals, I would like to see ${look.name} coolers at your Virugambakkam store.`
-                )}
+                href={SITE.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center border border-ivory/45 bg-ivory/8 px-7 py-3.5 text-sm font-medium tracking-wide text-ivory backdrop-blur-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-ivory hover:bg-ivory/18"
               >
-                Ask about {look.name}
+                Enquire on WhatsApp
               </a>
             </motion.div>
 

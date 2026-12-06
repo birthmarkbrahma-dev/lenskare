@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     absolute: "Coolers and Sunglasses | Lenskarei Opticals Chennai",
   },
   description:
-    "Compare square, aviator, round, cat-eye, rectangle and geometric coolers in acetate and metal at Lenskarei Opticals, Virugambakkam.",
+    "Compare square, aviator, round, cat eye, rectangle and geometric coolers in acetate and metal at Lenskarei Opticals, Virugambakkam.",
 };
 
 export default function CoolersPage() {
@@ -49,7 +49,7 @@ export default function CoolersPage() {
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted">
               Acetate holds colour and a thicker rim. Metal stays fine across
-              the bridge. Both are in the Virugambakkam store — ask which
+              the bridge. Both are in the Virugambakkam store. Ask which
               finish is on the pair you like.
             </p>
           </Reveal>
@@ -71,7 +71,7 @@ export default function CoolersPage() {
                     Acetate
                   </p>
                   <p className="mt-1 text-sm leading-relaxed text-muted">
-                    Square, cat-eye and rectangle sit in polished acetate, with
+                    Square, cat eye and rectangle sit in polished acetate, with
                     colour that reads from across the room.
                   </p>
                 </figcaption>
@@ -103,9 +103,7 @@ export default function CoolersPage() {
 
           <Reveal className="mt-12 flex flex-wrap items-center gap-4">
             <a
-              href={SITE.whatsappHrefWithTopic(
-                "Hello Lenskarei Opticals, I would like to check the coolers and sunglasses currently available at your Virugambakkam store."
-              )}
+              href={SITE.whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center bg-maroon px-6 py-3.5 text-sm font-medium tracking-wide text-ivory transition-colors hover:bg-accent"

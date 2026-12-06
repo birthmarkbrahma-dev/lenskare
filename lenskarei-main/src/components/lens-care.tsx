@@ -12,7 +12,7 @@ const CARE = [
   },
   {
     title: "Coatings and clarity",
-    text: "Ask what is in the store — anti-reflective, blue-light comfort and tints change by lens, and we confirm the pair before you decide.",
+    text: "Ask what is in the store. Anti-reflective, blue-light comfort and tints change by lens, and we confirm the pair before you decide.",
     icon: CoatIcon,
   },
   {
@@ -61,9 +61,7 @@ export function LensCare() {
               />
             </div>
             <a
-              href={SITE.whatsappHrefWithTopic(
-                "Hello Lenskarei Opticals, I would like to ask about lens care, coatings and a frame fitting at your Virugambakkam store."
-              )}
+              href={SITE.whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-8 inline-flex items-center justify-center bg-maroon px-6 py-3.5 text-sm font-medium tracking-wide text-ivory transition-all duration-200 hover:-translate-y-0.5 hover:bg-accent"

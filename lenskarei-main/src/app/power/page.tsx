@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BrandRail } from "@/components/brand-rail";
+import { BrandRail, LensBrandRail } from "@/components/brand-rail";
 import { PowerStudio } from "@/components/power-studio";
 import { Reveal } from "@/components/motion";
 import { LENS_PATHS } from "@/lib/optics";
@@ -41,6 +41,7 @@ export default function PowerPage() {
       </section>
 
       <BrandRail />
+      <LensBrandRail />
 
       <section className="py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
@@ -77,9 +78,7 @@ export default function PowerPage() {
 
           <Reveal className="mt-12 flex flex-wrap items-center gap-4">
             <a
-              href={SITE.whatsappHrefWithTopic(
-                "Hello Lenskarei Opticals, I would like to enquire about power glasses and the lens options at your Virugambakkam store."
-              )}
+              href={SITE.whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center bg-maroon px-6 py-3.5 text-sm font-medium tracking-wide text-ivory transition-colors hover:bg-accent"
@@ -87,7 +86,7 @@ export default function PowerPage() {
               Enquire about power glasses
             </a>
             <Link
-              href="/eyewear-guide#faces"
+              href="/frames#faces"
               className="inline-flex items-center gap-2 border-b border-maroon/40 py-2 text-sm font-medium text-maroon"
             >
               See frames for face shapes

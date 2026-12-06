@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { BrandRail } from "@/components/brand-rail";
+import { BrandRail, LensBrandRail } from "@/components/brand-rail";
 import { EyeCheck } from "@/components/eye-check";
 import { LOOKS } from "@/components/glasses";
 import { HeroShowcase } from "@/components/hero-showcase";
@@ -14,6 +14,7 @@ export default function HomePage() {
     <main>
       <HeroShowcase />
       <BrandRail />
+      <LensBrandRail />
       <EyeCheck />
 
       <section className="py-20 sm:py-28">
@@ -144,9 +145,7 @@ export default function HomePage() {
               Open the collection
             </Link>
             <a
-              href={SITE.whatsappHrefWithTopic(
-                "Hello Lenskarei Opticals, I would like to check the coolers and sunglasses currently available at your Virugambakkam store."
-              )}
+              href={SITE.whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center border border-maroon/30 px-6 py-3.5 text-sm font-medium tracking-wide text-maroon transition-colors hover:border-maroon hover:bg-mist"
@@ -179,7 +178,7 @@ export default function HomePage() {
           <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
             {FACE_SHAPES.map((face, index) => (
               <ImageFrameReveal key={face.id} delay={index * 0.05}>
-                <Link href="/eyewear-guide#faces" className="group block bg-ivory">
+                <Link href="/frames#faces" className="group block bg-ivory">
                   <span className="relative block aspect-[3/4] overflow-hidden">
                     <Image
                       src={face.image}
@@ -206,13 +205,12 @@ export default function HomePage() {
 
       <LensCare />
 
-      {/* 03 Eyewear Guide Tease */}
       <section className="border-y border-maroon/12 bg-mist/65 py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <div className="grid items-center gap-12 lg:grid-cols-12">
             <Reveal className="lg:col-span-6">
               <p className="text-xs font-medium uppercase tracking-[0.2em] text-maroon">
-                Eyewear Guide
+                Frames
               </p>
               <h2 className="mt-3 font-serif text-3xl font-semibold leading-tight text-maroon sm:text-4xl">
                 A little detail makes choosing easier
@@ -223,10 +221,10 @@ export default function HomePage() {
               </p>
               <div className="mt-7">
                 <Link
-                  href="/eyewear-guide"
+                  href="/frames"
                   className="inline-flex items-center justify-center border border-maroon px-6 py-3 text-sm font-medium tracking-wide text-maroon transition-colors hover:bg-maroon hover:text-ivory"
                 >
-                  Read the Eyewear Guide
+                  See the frames
                 </Link>
               </div>
             </Reveal>
@@ -244,7 +242,7 @@ export default function HomePage() {
                     </span>
                   </div>
                   <span className="text-3xl text-maroon/35" aria-hidden="true">
-                    —
+                    ·
                   </span>
                   <div>
                     <span>18</span>
@@ -253,7 +251,7 @@ export default function HomePage() {
                     </span>
                   </div>
                   <span className="text-3xl text-maroon/35" aria-hidden="true">
-                    —
+                    ·
                   </span>
                   <div>
                     <span>140</span>

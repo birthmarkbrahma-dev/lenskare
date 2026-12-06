@@ -77,7 +77,7 @@ export const FACE_SHAPES = [
   {
     id: "heart",
     name: "Heart",
-    frame: "Light cat-eye",
+    frame: "Light cat eye",
     line: "Wider at the brow, narrower at the chin. A light upswept rim follows the forehead and stays fine below.",
     image: "/images/faces/heart.jpg",
   },

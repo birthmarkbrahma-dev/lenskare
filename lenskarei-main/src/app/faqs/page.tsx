@@ -26,13 +26,13 @@ const FAQ_GROUPS: FaqGroup[] = [
         id: "frame-numbers",
         question: "What do the numbers inside a frame mean?",
         answer:
-          "A marking such as 52–18–140 usually gives the lens width, bridge width and temple length in millimetres. The example is for explanation; each frame design has its own measurements.",
+          "A marking such as 52-18-140 usually gives the lens width, bridge width and temple length in millimetres. The example is for explanation. Each frame design has its own measurements.",
       },
       {
         id: "same-size-label",
         question: "Will the same size label fit the same across every design?",
         answer:
-          "Not always. Shape, bridge design and dimensions can change how a frame feels. Use the millimetre measurements—and try the fit in person where possible—when comparing pairs.",
+          "Not always. Shape, bridge design and dimensions can change how a frame feels. Use the millimetre measurements, and try the fit in person where possible, when comparing pairs.",
       },
       {
         id: "reference-frame",
@@ -68,7 +68,7 @@ const FAQ_GROUPS: FaqGroup[] = [
         id: "face-shape",
         question: "Can you suggest a frame for my face?",
         answer:
-          "Yes. The eyewear guide shows oval, round, square, heart and oblong references. Send a front-facing photo on WhatsApp and we will suggest silhouettes that are in stock. The fit on your nose and temples still has to be tried.",
+          "Yes. The Frames page shows oval, round, square, heart and oblong references. Send a front facing photo on WhatsApp and we will suggest silhouettes that are in stock. The fit on your nose and temples still has to be tried.",
       },
     ],
   },
@@ -98,13 +98,13 @@ const FAQ_GROUPS: FaqGroup[] = [
         id: "where-is-store",
         question: "Where is Lenskarei Opticals located?",
         answer:
-          "Our store is at No. 83, Kaliamman Koil Street, Virugambakkam, Chennai – 600092. You can call or WhatsApp 9884468233 for directions.",
+          "Our store is at No. 83, Kaliamman Koil Street, Virugambakkam, Chennai 600092. You can call or WhatsApp 9884468233 for directions.",
       },
       {
         id: "opening-hours",
         question: "What time is the store open?",
         answer:
-          "Indicative hours are Monday to Friday, 10:00 AM – 9:00 PM, and Saturday to Sunday, 10:00 AM – 9:30 PM. Please call or WhatsApp 9884468233 to confirm current opening hours before visiting.",
+          "Indicative hours are Monday to Friday, 10:00 AM to 9:30 PM, and Saturday to Sunday, 10:00 AM to 9:30 PM. Please call or WhatsApp 9884468233 to confirm current opening hours before visiting.",
       },
       {
         id: "check-before-visit",

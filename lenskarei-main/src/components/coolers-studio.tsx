@@ -65,14 +65,12 @@ export function CoolersStudio() {
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a
-              href={SITE.whatsappHrefWithTopic(
-                `Hello Lenskarei Opticals, I am interested in ${look.name} coolers in ${look.finish.toLowerCase()} at your Virugambakkam store.`
-              )}
+              href={SITE.whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center bg-maroon px-6 py-3.5 text-sm font-medium tracking-wide text-ivory transition-all duration-200 hover:-translate-y-0.5 hover:bg-accent"
             >
-              Ask about {look.name}
+              Enquire on WhatsApp
             </a>
             <Link
               href="/contact"

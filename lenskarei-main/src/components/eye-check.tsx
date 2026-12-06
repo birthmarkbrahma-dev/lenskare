@@ -102,9 +102,7 @@ export function EyeCheck() {
             ))}
             <Reveal>
               <a
-                href={SITE.whatsappHrefWithTopic(
-                  "Hello Lenskarei Opticals, I would like to book a free eye checkup and ask about lenses at your Virugambakkam store."
-                )}
+                href={SITE.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center bg-ivory px-6 py-3.5 text-sm font-medium tracking-wide text-maroon transition-all duration-200 hover:-translate-y-0.5 hover:bg-mist"
